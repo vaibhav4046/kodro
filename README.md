@@ -491,7 +491,7 @@ Teacher and pupil material:
 
 The committed demonstration compares an illustrative baseline at **0.040 kWh** central operating energy with a candidate at **0.020 kWh** (**-50%**). That is an energy scenario comparison only, not measured impact, a carbon saving, or lifecycle assessment. With no sourced carbon factor, **CO2e is not claimed**.
 
-[NextStep submission](NEXTSTEP_SUBMISSION.md) | [EarthProof audit and reproducibility](NEXTSTEP_2026.md)
+[NextStep submission](docs/history/NEXTSTEP_SUBMISSION.md) | [EarthProof audit and reproducibility](docs/history/NEXTSTEP_2026.md)
 
 ## Acknowledgements
 

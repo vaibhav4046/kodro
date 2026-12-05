@@ -8,8 +8,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 APP = ROOT / "src" / "kodro" / "assets" / "web" / "app.jsx"
 README = ROOT / "README.md"
-AUDIT = ROOT / "NEXTSTEP_2026.md"
-SUBMISSION = ROOT / "NEXTSTEP_SUBMISSION.md"
+AUDIT = ROOT / "docs" / "history" / "NEXTSTEP_2026.md"
+SUBMISSION = ROOT / "docs" / "history" / "NEXTSTEP_SUBMISSION.md"
 REPORT = ROOT / "docs" / "eval" / "earthproof-comparison-report.json"
 
 
