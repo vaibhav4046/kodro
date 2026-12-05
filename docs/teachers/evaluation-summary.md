@@ -8,7 +8,7 @@
 > persona-task evaluation (`docs/developers/evaluation.md`, section 4: 40/40 narrow
 > executable cells in one seeded synthetic run, scored by the shipped interpreter and
 > self-test). The real classroom
-> questions are answered only by the planned human study (`HUMAN_TODO.md`).
+> questions are answered only by the planned human study (`docs/history/HUMAN_TODO.md`).
 
 **Status:** Design-review artefact. No study has been conducted with teachers, simulated or otherwise, and this document approves nothing.
 **Method:** One analyst wrote eight teacher archetypes (non-specialist KS3 cover through experienced GCSE CS leads and a SENDCo) and walked the end-to-end workflow (welcome wizard, lessons, teacher dashboard, editor, replay debugger) through each archetype's likely priorities and objections.
@@ -80,5 +80,5 @@ end to end.
 |---|---|
 | Does the assistant produce working programs? | Objective persona-task evaluation, `docs/developers/evaluation.md` section 4 (40/40 cells in one narrow seeded synthetic run; not a usability result) |
 | Is invalid generated code caught? | Deterministic interpreter, grounding and honesty gates; the current 40-cell run produced no failing cell, so it does not by itself measure rejection recall |
-| Does Kodro work for teachers and pupils in a classroom? | Planned human study (`HUMAN_TODO.md`); not yet run, no results exist |
+| Does Kodro work for teachers and pupils in a classroom? | Planned human study (`docs/history/HUMAN_TODO.md`); not yet run, no results exist |
 | What should the classroom study look for? | The hypotheses above |

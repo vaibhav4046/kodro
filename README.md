@@ -171,7 +171,7 @@ What currently ships in this repository:
   KS3 and 8 are KS4 stretch. Each has stated goals and offline hints. Each lesson is graded on
   the run you watch, in the lesson's own world. The independent audit that
   found the earlier visible-world and grading mismatches is kept as a dated
-  record in [`AUDIT_CODEX.md`](AUDIT_CODEX.md).
+  record in [`docs/history/AUDIT_CODEX.md`](docs/history/AUDIT_CODEX.md).
 - **Every lesson is provably finishable.** Each ships one worked answer,
   shown to a pupil only after the hints run out. Those answers are not
   editorial: an automated gate runs all twenty four through *both* marking
@@ -215,7 +215,7 @@ the right.
 
 These are rendered from the real app (the WebGL viewport included) via
 the offline capture script `scripts/build_screenshot_harness.cjs` plus
-headless Chrome; see [`HUMAN_TODO.md`](HUMAN_TODO.md) for how to
+headless Chrome; see [`docs/history/HUMAN_TODO.md`](docs/history/HUMAN_TODO.md) for how to
 regenerate them.
 
 ## Download and install

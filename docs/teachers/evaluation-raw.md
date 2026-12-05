@@ -7,7 +7,7 @@
 > no quotes, and no feedback below, only hypotheses the analyst wrote in each archetype's
 > voice of concern. The measured evidence for the assistant is the objective persona-task
 > evaluation (`docs/developers/evaluation.md`, section 4: 40/40 narrow executable cells in one seeded synthetic run). The real
-> classroom questions are answered only by the planned human study (`HUMAN_TODO.md`).
+> classroom questions are answered only by the planned human study (`docs/history/HUMAN_TODO.md`).
 
 **Status:** Design-review artefact; approves nothing.
 **Method:** One analyst walked the end-to-end workflow (welcome wizard, lessons, teacher dashboard, editor, replay debugger) through eight archetypes' likely priorities and objections. Each note below is a hypothesis to test in the human study, not an observation.

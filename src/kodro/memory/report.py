@@ -2,7 +2,7 @@
 
 Produces a single, dependency-free HTML document summarising a pupil's
 journey -- submissions, scores, per-concept strengths, achievements and
-streak -- for the teacher evaluation study (see ``HUMAN_TODO.md``). The
+streak -- for the teacher evaluation study (see ``docs/history/HUMAN_TODO.md``). The
 builder is **Tk-free and deterministic** so it unit-tests without a
 display; only :func:`export_progress_report` touches the filesystem.
 
