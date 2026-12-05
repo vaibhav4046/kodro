@@ -80,7 +80,7 @@ Of PR 3's 41 files, 14 are also dirty locally and 27 are not.
 
 Cleanly portable (no local edit, can be taken from PR 3 without a content
 decision): `.kodro/autonomy/{ACCEPTANCE_MATRIX,DISSERTATION_TRACEABILITY,EVIDENCE.json,HANDOFF,STATE}`,
-`CHANGELOG.md`, `HUMAN_TODO.md`, `docs/ACCEPTANCE.md`, `docs/GPT_HANDOFF.md`,
+`CHANGELOG.md`, `docs/history/HUMAN_TODO.md`, `docs/ACCEPTANCE.md`, `docs/GPT_HANDOFF.md`,
 `docs/HANDOFF_GPT56_COMPLETE.md`, `docs/PRODUCT_DIRECTION_2026.md`,
 `docs/dissertation/{INTEGRITY_AUDIT,REFERENCE_AUDIT,REVISION_TRACKING,VERIFICATION_REVIEW}_2026-08-13.md`,
 `docs/index.md`, the four `docs/teachers/*.md`, `scripts/qa_honesty.mjs`,

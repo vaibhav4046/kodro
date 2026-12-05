@@ -8,16 +8,6 @@ watch a robot try it in a visual test world.
 
 ![Kodro front door with four routes into learning, design, free play and lesson authoring](docs/design/kodro-home.png)
 
-## NextStep Hacks 2026 · Kodro EarthProof
-
-**Kodro predates the hackathon; EarthProof is the NextStep Hacks 2026 contribution.** It adds auditable environmental scenario evidence at the hardware decision point instead of hiding sustainability behind a green score.
-
-**Design -> Simulate -> Prove -> EarthProof -> Build**
-
-The committed demonstration compares an illustrative baseline at **0.040 kWh** central operating energy with a candidate at **0.020 kWh** (**-50%**). That is an energy scenario comparison only, not measured impact, a carbon saving, or lifecycle assessment. With no sourced carbon factor, **CO2e is not claimed**.
-
-[NextStep submission](NEXTSTEP_SUBMISSION.md) | [EarthProof audit and reproducibility](NEXTSTEP_2026.md)
-
 ## Choose your route
 
 | I want to... | Start with |
@@ -171,7 +161,7 @@ What currently ships in this repository:
   KS3 and 8 are KS4 stretch. Each has stated goals and offline hints. Each lesson is graded on
   the run you watch, in the lesson's own world. The independent audit that
   found the earlier visible-world and grading mismatches is kept as a dated
-  record in [`AUDIT_CODEX.md`](AUDIT_CODEX.md).
+  record in [`docs/history/AUDIT_CODEX.md`](docs/history/AUDIT_CODEX.md).
 - **Every lesson is provably finishable.** Each ships one worked answer,
   shown to a pupil only after the hints run out. Those answers are not
   editorial: an automated gate runs all twenty four through *both* marking
@@ -215,7 +205,7 @@ the right.
 
 These are rendered from the real app (the WebGL viewport included) via
 the offline capture script `scripts/build_screenshot_harness.cjs` plus
-headless Chrome; see [`HUMAN_TODO.md`](HUMAN_TODO.md) for how to
+headless Chrome; see [`docs/history/HUMAN_TODO.md`](docs/history/HUMAN_TODO.md) for how to
 regenerate them.
 
 ## Download and install
@@ -490,6 +480,18 @@ Teacher and pupil material:
 - [Printable worksheets](docs/teachers/worksheet-block-a-first-programs.md)
 - [Teacher answer key](docs/teachers/answer-key.md)
 - [Pupil API cheatsheet](docs/pupils/api-cheatsheet.md)
+
+## Background
+
+### NextStep Hacks 2026 · Kodro EarthProof
+
+**Kodro predates the hackathon; EarthProof is the NextStep Hacks 2026 contribution.** It adds auditable environmental scenario evidence at the hardware decision point instead of hiding sustainability behind a green score.
+
+**Design -> Simulate -> Prove -> EarthProof -> Build**
+
+The committed demonstration compares an illustrative baseline at **0.040 kWh** central operating energy with a candidate at **0.020 kWh** (**-50%**). That is an energy scenario comparison only, not measured impact, a carbon saving, or lifecycle assessment. With no sourced carbon factor, **CO2e is not claimed**.
+
+[NextStep submission](NEXTSTEP_SUBMISSION.md) | [EarthProof audit and reproducibility](NEXTSTEP_2026.md)
 
 ## Acknowledgements
 

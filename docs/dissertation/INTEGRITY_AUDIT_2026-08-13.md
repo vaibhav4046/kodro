@@ -11,7 +11,7 @@
     CA3 brief counts front matter into the limit and excludes only appendices,
     so the operative figure is total sheets minus appendix sheets, under which
     the same document was 58. It has since been reduced to 61 sheets with
-    appendices A to G on sheets 51 to 61, so 50 of 50. See `HUMAN_TODO.md`
+    appendices A to G on sheets 51 to 61, so 50 of 50. See `docs/history/HUMAN_TODO.md`
     section 6 and section 2 of `docs/ca2/BRIEF_VERIFIED.md`.
 - Product baseline: 24 lessons (3 KS1, 4 KS2, 9 KS3 and 8 KS4)
 

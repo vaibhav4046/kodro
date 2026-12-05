@@ -17,7 +17,7 @@ Official rules override this file if they change.
   description, **public repo + OSI license + README setup/run instructions**,
   **video <3 min on YouTube**, track choice, Token Factory/NVIDIA feedback,
   and — for pre-existing projects — a **written explanation of significant
-  updates during the period** (`CHANGELOG_HACKATHON.md`).
+  updates during the period** (`docs/history/CHANGELOG_HACKATHON.md`).
 - Stage 1 pass/fail (theme fit + real API/SDK use, no superficial rebrand);
   Stage 2 equal weights: Technological Implementation, Design, Potential
   Impact, Quality of Idea. Tie-breaks cascade from the first criterion.

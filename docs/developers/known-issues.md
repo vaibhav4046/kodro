@@ -43,4 +43,4 @@ human is expected to verify visually before the final v1.0.0 tag.
 ## Demo GIF
 
 - **The README demo GIF is a placeholder until the human records it.**
-  See ``HUMAN_TODO.md`` for the exact ``ffmpeg`` / ``peek`` command.
+  See ``docs/history/HUMAN_TODO.md`` for the exact ``ffmpeg`` / ``peek`` command.

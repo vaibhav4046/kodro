@@ -227,7 +227,7 @@ state of the repository.
   of them shipped to every person who installed Kodro. They are deleted, and
   `tests/unit/test_shipped_assets_are_clean.py` now fails the build if
   underscore-prefixed scratch reappears there.
-- Repository clutter at the root: `AUDIT_CODEX.md`, `HUMAN_TODO.md`.
+- Repository clutter at the root: `AUDIT_CODEX.md`, `HUMAN_TODO.md` (since moved to `docs/history/`).
 - Any file path containing the machine's user name. This rules out a full-screen
   file explorer and most terminal title bars. Set the terminal to show a short
   relative prompt before recording.

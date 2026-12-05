@@ -149,7 +149,7 @@ All under `src/kodro/assets/web/`:
 - CA1 proposal (marked ~A / 74): `docs/ca1/CA1_Specification_Design_Proposal.html`,
   `docs/ca1/Kodro_CA1_Specification_Design_Proposal.pdf`, text at `docs/ca1/_proposal_text.txt`,
   figures in `docs/ca1/img/`.
-- `HUMAN_TODO.md` — the things only a human can finish. It held three when this
+- `docs/history/HUMAN_TODO.md` — the things only a human can finish. It held three when this
   file was written; as of 15 August 2026 five numbered sections are open (teacher
   study, release tag, deferred polish, the page limit against the current brief,
   and the published-history decision) plus one optional item, with sections 4 and
@@ -237,7 +237,7 @@ All under `src/kodro/assets/web/`:
 7. Grow `docs/dissertation/Kodro_Dissertation.tex` toward the 50pp CA3 spec: tighten
    Intro/positioning, Requirements (tables + use cases), Design + architecture,
    Implementation (real, from the actual code), Evaluation (honest measured persona-eval +
-   the observed self-refinement loop; mark the teacher study as pending in `HUMAN_TODO.md`),
+   the observed self-refinement loop; mark the teacher study as pending in `docs/history/HUMAN_TODO.md`),
    Conclusion. No fabricated data or citations. No em-dashes. Keep the AI disclosure.
 8. Regenerate the PDF and proof it in the browser/PDF viewer.
 

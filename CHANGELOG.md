@@ -446,7 +446,7 @@ than the gap.
     teacher-dashboard shortcut.
   - `launch()` calls `build_app()` and enters Tk's main loop.
   - `python -m robolearn` now opens the full UI instead of a placeholder.
-- `HUMAN_TODO.md` enumerates the three deliverables the autonomous
+- `docs/history/HUMAN_TODO.md` enumerates the three deliverables the autonomous
   build deliberately leaves to a human: recording the README demo GIF,
   conducting the 5-8 teacher evaluation study, and tagging `v1.0.0`
   once both are complete.
@@ -473,7 +473,7 @@ than the gap.
   - CSV export writes `pupil_id,display_name,<concept-1>,<concept-2>,...`
     so a teacher can drop the file straight into Excel / Sheets.
   - PDF export is deferred (see `docs/developers/known-issues.md` and
-    `HUMAN_TODO.md`).
+    `docs/history/HUMAN_TODO.md`).
 - Time-travel debugger (`ui.replay_dialog`):
   - Modal `Toplevel` with a `ttk.Scale` slider that scrubs through a
     `Tracer`'s recorded events.

@@ -9,7 +9,7 @@ description = "Offline AI-assisted robotics design and simulation platform (Kodr
 readme = "README.md"
 requires-python = ">=3.12"
 license = { file = "LICENSE" }
-authors = [{ name = "RoboLearn contributors" }]
+authors = [{ name = "Vaibhav Lalwani" }]
 keywords = ["education", "stem", "robotics", "simulator", "ks3", "ks4"]
 classifiers = [
     "Development Status :: 4 - Beta",

@@ -11,7 +11,7 @@ local Ollama picker example).
 - Public MIT repo with README run instructions; deterministic kinematic
   simulator + grader + Prove contracts + Genesis compare loop (the
   falsification loop the track rewards, minus the sponsor runtime).
-- Eligible-window update story with 52 commits (`CHANGELOG_HACKATHON.md`).
+- Eligible-window update story with 52 commits (`docs/history/CHANGELOG_HACKATHON.md`).
 - Raw demo footage: scripted 90 s golden journey, 7/7 assertions, no mocks.
 - Offline-first posture matches "sense/act with evidence before hardware".
 
