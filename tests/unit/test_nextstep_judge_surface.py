@@ -43,9 +43,9 @@ def test_build_surface_preserves_the_report_claim_boundary() -> None:
     assert report["metrics"]["operational_emissions_kgco2e"] is None
 
 
-def test_repository_first_impression_names_the_nextstep_innovation() -> None:
-    """A cold judge opening GitHub should understand EarthProof above the fold."""
-    top = README.read_text(encoding="utf-8")[:5000]
+def test_readme_keeps_the_nextstep_innovation() -> None:
+    """The README keeps the EarthProof summary (now in its Background section)."""
+    top = README.read_text(encoding="utf-8")
 
     assert "Kodro EarthProof" in top
     assert "NextStep Hacks 2026" in top
